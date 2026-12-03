@@ -455,20 +455,20 @@
       ]
     },
     {
-      "id": "mhclg-clause-178-historic-mixed-demise-long-lease",
+      "id": "mhclg-wdtk-response-notification-3655134",
       "body": "Ministry of Housing, Communities and Local Government",
-      "question": "Does MHCLG hold policy or legislative records explaining whether clause 178 covers a pre-commencement long residential lease that also demises agricultural or estate land?",
-      "answer": "Pending. The narrow FOI request of 28 November 2026 seeks existing, non-privileged policy or legislative records about clause 178(2)(a) and (b), including how the definition interacts with clauses 177 and 180. MHCLG acknowledged the request and said it aims to respond by 30 December 2026. No substantive answer has yet been received.",
+      "question": "What did MHCLG say in its new response to the WhatDoTheyKnow request “Great House Farm, Llandough (Sir Herbert of Swansea to Vaughan)”?",
+      "answer": "Pending review. WhatDoTheyKnow sent a notification on 2 December 2026 that MHCLG had published a new response, identified as incoming-3655134. The Gmail notification contains only the link, not the response text, and the response body could not be retrieved during this reconciliation. It is therefore not treated as a substantive answer until the published response has been read.",
       "status": "pending",
       "kind": "pending",
-      "reference": "WDTK request: Great House Farm, Llandough (Sir Herbert of Swansea to Vaughan)",
-      "asked": "2026-11-28",
+      "reference": "incoming-3655134",
+      "asked": "",
       "answered": "",
-      "due": "2026-12-30",
+      "due": "",
       "sources": [
         {
-          "label": "Public WhatDoTheyKnow request page; MHCLG acknowledgement",
-          "url": "https://www.whatdotheyknow.com/request/great_house_farm_llandough_sir_h"
+          "label": "Gmail notification from WhatDoTheyKnow, 2 December 2026; incoming-3655134 (response text not included in notification)",
+          "url": "https://www.whatdotheyknow.com/request/great_house_farm_llandough_sir_h?nocache=incoming-3655134#incoming-3655134"
         }
       ]
     },
