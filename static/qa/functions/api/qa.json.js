@@ -15,7 +15,9 @@ export async function onRequestGet({ request, env }) {
       readAsset('/api/qa.json', request, env),
       readAsset('/api/qa-addenda.json', request, env),
     ]);
-    const qa = [...(base.qa || []), ...(extra.qa || [])];
+    const updates = new Map((extra.updates || []).map(x => [x.id, x]));
+    const merged = (base.qa || []).map(x => { const patch = updates.get(x.id); if (!patch) return x; updates.delete(x.id); return { ...x, ...patch, refs: [...(x.refs || []), ...(patch.refs || [])] }; });
+    const qa = [...merged, ...(extra.qa || [])];
     return json({ ...base, qa, count: qa.length, generated: extra.generated || base.generated, source: 'base snapshot + curated correspondence addendum' });
   } catch {
     return json({ error: 'qa_dataset_unavailable' }, 503);
