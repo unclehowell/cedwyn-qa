@@ -582,19 +582,19 @@
       "id": "mhclg-wdtk-response-notification-3655134",
       "party": "ministry-of-housing-communities-and-local-government",
       "party_name": "Ministry of Housing, Communities and Local Government",
-      "asked": "",
+      "asked": "2026-11-20",
       "answered": "",
       "kind": "pending",
       "status": "pending",
-      "pairing": "incoming-3655134",
-      "ref": "incoming-3655134",
+      "pairing": "FOI2026/36556; incoming-3655134",
+      "ref": "FOI2026/36556; incoming-3655134",
       "asked_msg": "",
       "answer_msg": "",
-      "question": "What did MHCLG say in its new response to the WhatDoTheyKnow request “Great House Farm, Llandough (Sir Herbert of Swansea to Vaughan)”?",
-      "answer": "Pending review. WhatDoTheyKnow sent a notification on 2 December 2026 that MHCLG had published a new response, identified as incoming-3655134. The Gmail notification contains only the link, not the response text, and the response body could not be retrieved during this reconciliation. It is therefore not treated as a substantive answer until the published response has been read.",
+      "question": "What policy or legislative records does MHCLG hold about the effect of Commonhold and Leasehold Reform Bill clauses 176–180 on historic long residential leases, including a dwelling within a wider agricultural or estate demise?",
+      "answer": "Pending review. This request was submitted on 20 November 2026 under FOI2026/36556. WhatDoTheyKnow sent a notification on 2 December that MHCLG had published a new response, identified as incoming-3655134. The Gmail notification contains only the link, not the response text, and the response body could not be retrieved during this reconciliation. No substantive answer is recorded until the published response has been read.",
       "url": "https://www.whatdotheyknow.com/request/great_house_farm_llandough_sir_h?nocache=incoming-3655134#incoming-3655134",
       "refs": [
-        "Gmail notification from WhatDoTheyKnow, 2 December 2026; incoming-3655134 (response text not included in notification)"
+        "Public WhatDoTheyKnow request FOI2026/36556; Gmail response notification 2 December 2026 (incoming-3655134; response text not included in notification)"
       ],
       "years": [
         2026
