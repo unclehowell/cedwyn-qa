@@ -1,0 +1,674 @@
+{
+  "schema": "bucklerfamily-qa-api-addendum/1",
+  "generated": "2026-12-03",
+  "count": 29,
+  "qa": [
+    {
+      "id": "qa-defra-supplementary-search-found-no-records",
+      "party": "department-for-environment-food-and-rural-affairs",
+      "party_name": "Department for Environment, Food and Rural Affairs",
+      "asked": "2026-10-29",
+      "answered": "2026-10-29",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Did Defra's supplementary search identify any information about Great House Farm / Tŷ Mawr?",
+      "answer": "No. After receiving the additional nomenclature information, Defra says it searched, including within its Records Management Team, but identified no information within the request's scope. It confirmed that its response remained unchanged.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Defra Information Rights Team, 29 October 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-postal-museum-holds-no-individual-posting-records",
+      "party": "the-postal-museum",
+      "party_name": "The Postal Museum",
+      "asked": "2026-11-20",
+      "answered": "2026-11-20",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does The Postal Museum hold individual posting or delivery records that could establish whether a letter was sent from Llandough to BP Pension Trust in late 1974?",
+      "answer": "No. The archive said it holds no information, data or records about individual letters and parcels sent. Its collections concern records created or used by the General Post Office and its successors. It suggested asking whether BP Pension Trust has an archive. This does not establish whether Mary's letter was sent; it establishes that this archive cannot verify it.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: The Postal Museum Archives, 20 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-lambeth-palace-library-great-house-farm-search",
+      "party": "lambeth-palace-library",
+      "party_name": "Lambeth Palace Library",
+      "asked": "2026-10-29",
+      "answered": "2026-11-12",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Did Lambeth Palace Library identify records relating to Great House Farm / Tŷ Mawr, Llandough?",
+      "answer": "No. The archivist said its catalogues and databases had been searched without identifying records relating to Great House Farm. If the property was formerly Church in Wales property, the library suggested contacting the National Library of Wales because Welsh church-property records were transferred following disestablishment.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Lambeth Palace Library, 12 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-bgs-self-service-search-routes-for-llandough-records",
+      "party": "british-geological-survey",
+      "party_name": "British Geological Survey",
+      "asked": "2026-11-02",
+      "answered": "2026-11-05",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "IDA 312230",
+      "ref": "IDA 312230",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Which free self-service sources can be used to search BGS borehole, site-investigation, mine-plan and geological-map records for Llandough / Leckwith?",
+      "answer": "BGS directed the requester to its GeoIndex Onshore for boreholes, site investigations and minerals data; the Mine Plans Catalogue for available mine plans; and the BGS Maps Portal for geological maps and sections. It said unapproved historical fieldslips and field notebooks, if available for the site, are held in the BGS Library and can be viewed by appointment. BGS explained that its staff cannot conduct a reliable site-specific search where reports are not spatially referenced to a point; the requester must inspect the wider-area GeoIndex results.",
+      "url": "https://www.bgs.ac.uk/map-viewers/geoindex-onshore/",
+      "refs": [
+        "Gmail correspondence: British Geological Survey, 5 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-bgs-site-investigations-14354-and-32710",
+      "party": "british-geological-survey",
+      "party_name": "British Geological Survey",
+      "asked": "2026-11-02",
+      "answered": "2026-11-16",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "IDA 312230; Site Investigations 14354 and 32710",
+      "ref": "IDA 312230; Site Investigations 14354 and 32710",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Which BGS site-investigation records were identified for the Llandough / Leckwith area, and what do their catalogue entries show?",
+      "answer": "BGS identified two non-confidential investigations available to purchase: Site Investigation 14354, a large hard-copy file attributed to Cardiff Bay Development Corporation and drilled by Norwest Holst under contract F08387; and Site Investigation 32710, a 39-page scanned file attributed to South Glamorgan County Council and drilled by Norwest Holst under contract F8611. BGS quoted £170.35 including VAT to scan and supply 14354, and £24 including VAT for 32710. No purchase was authorised or made; the records still need to be checked against the precise target parcel before being treated as site-specific evidence.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: British Geological Survey, 16 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-bgs-fieldslips-and-djd-lawrence-notebook-search",
+      "party": "british-geological-survey",
+      "party_name": "British Geological Survey",
+      "asked": "2026-11-02",
+      "answered": "2026-11-16",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "IDA 312230; fieldslips ST17SE NW-FDSLIP-1978-1971/9327",
+      "ref": "IDA 312230; fieldslips ST17SE NW-FDSLIP-1978-1971/9327",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does BGS hold fieldslips or field notebooks covering the specified Llandough area, including work by D. J. D. Lawrence?",
+      "answer": "BGS supplied National Grid fieldslips dated 1976 and 1978 covering the specified area, with a separate document explaining their limitations as unapproved working records. BGS said field notebooks can be viewed by appointment in its Library, but its database search found no entries for D. J. D. Lawrence. The absence of a database entry is not proof that no notebook or other field record ever existed.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: British Geological Survey, 16 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-dwrcymru-historical-water-disconnection-records",
+      "party": "d-r-cymru-welsh-water",
+      "party_name": "Dŵr Cymru Welsh Water",
+      "asked": "2026-10-29",
+      "answered": "2026-11-06",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does Dŵr Cymru hold historical records of the disconnection, shut-off, capping or termination of the water supply to Great House Farm?",
+      "answer": "Dŵr Cymru said the request did not fall within the definition of environmental information in regulation 2(1) EIR because it concerned the disconnection of a specific property rather than environmental state, factors or measures. It added that, even if the information were environmental information, it would refuse under regulation 12(4)(a): it does not hold the historical records sought, and any 1980s customer or property records would be outside its retention periods. It said it was unaware of another public authority likely to hold them and could not provide an audit trail for information no longer held.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Dŵr Cymru Welsh Water, 6 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-lga-ama-archive-review-and-referrals",
+      "party": "local-government-association",
+      "party_name": "Local Government Association",
+      "asked": "2026-10-20",
+      "answered": "2026-12-01",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "LGA/FOI/170",
+      "ref": "LGA/FOI/170",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Did the Local Government Association's follow-up review of predecessor archives identify records or guidance relevant to disputed land at Llandough?",
+      "answer": "On 1 December the LGA said it had reviewed the archives of its predecessor, the Association of Metropolitan Authorities, and held no information relating to the request. It recommended contacting the District Councils Network and County Councils Network. This is a limited answer about the AMA archive; it does not establish the custody or search outcome for every other predecessor association, nor does it identify any retention or transfer schedule.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Local Government Association FOI Team, 1 December 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-historic-england-nomenclature-search-results-26-04354",
+      "party": "historic-england",
+      "party_name": "Historic England",
+      "asked": "2026-10-29",
+      "answered": "2026-11-26",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "26/04354; earlier response 26/04323",
+      "ref": "26/04354; earlier response 26/04323",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "What did Historic England's supplementary searches using the Great House Farm / Tŷ Mawr nomenclature identify?",
+      "answer": "Historic England reported nil results for the specified regional, postcode, grid-reference and most locality/property-name searches. It found 81 Registry files containing the words “Great House”, but said none matched the required property. It directed the requester to search the National Heritage List for England using “Penarth”, “Great House” and “Ty Mawr”. It said very broad terms such as “Farmhouse” and “Rear wing” were too common to report safely across its systems. The response stated that it had nothing further to add to its earlier response 26/04323. This records Historic England's search outcome; it does not establish that no relevant record exists in another archive.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Historic England, 26 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-glamorgan-archives-planning-appendices-access",
+      "party": "glamorgan-archives",
+      "party_name": "Glamorgan Archives",
+      "asked": "2026-10-22",
+      "answered": "2026-11-27",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "2025-4905; DCVG/C/4/36/76-77 and DCVG/C/4/36/94",
+      "ref": "2025-4905; DCVG/C/4/36/76-77 and DCVG/C/4/36/94",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Do the planning committee papers for applications 89/01396/OUT and 92/00671/RES include the report appendices, and can the files be inspected?",
+      "answer": "Glamorgan Archives said that, if appendices to the reports exist, they will be held with the report. If they are not with the report, they have not been deposited with Glamorgan Archives and will not survive elsewhere in that archive's custody. The files are available to view in the public searchroom; copying can be quoted on request. The reply does not confirm that Appendices B–E are actually present: that must be checked in the files.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Glamorgan Archives, 27 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-glamorgan-archives-search-terms-used",
+      "party": "glamorgan-archives",
+      "party_name": "Glamorgan Archives",
+      "asked": "2026-10-22",
+      "answered": "2026-11-27",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "2025-4905",
+      "ref": "2025-4905",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Which catalogue search terms did Glamorgan Archives use for its Great House Farm follow-up?",
+      "answer": "The archivist said that, for its responses, Glamorgan Archives searched its catalogue using “Great House”, “Great House Farm” and “Ty Mawr”. The catalogue is publicly searchable through the archive's online catalogue.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Glamorgan Archives, 27 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-glamorgan-archives-planning-registers-land-charges-building-control",
+      "party": "glamorgan-archives",
+      "party_name": "Glamorgan Archives",
+      "asked": "2026-10-22",
+      "answered": "2026-11-27",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "2025-4905",
+      "ref": "2025-4905",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does Glamorgan Archives hold deposited planning registers, land-charges registers or building-control records for the relevant local authorities?",
+      "answer": "No. Glamorgan Archives said it does not hold planning registers, land-charges registers or building-control records deposited by the Vale of Glamorgan Council, South Glamorgan County Council or Cowbridge Rural District Council.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Glamorgan Archives, 27 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-glamorgan-archives-dbdt1237-1877-and-1938-papers",
+      "party": "glamorgan-archives",
+      "party_name": "Glamorgan Archives",
+      "asked": "2026-10-22",
+      "answered": "2026-11-27",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "2025-4905; DBDT/123/7",
+      "ref": "2025-4905; DBDT/123/7",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does DBDT/123/7 contain papers about the 1877 division of the holding or the 1938 Bute-to-Western Ground Rents conveyance?",
+      "answer": "Glamorgan Archives said DBDT/123/7 does not contain papers on either the 1877 division or the 1938 conveyance. The catalogue description does say that the file includes a plan. The archivist invited inspection of the file in the public searchroom or a request for a copying quotation. The 1939 tenancy record must not be treated as evidence of the contents of the missing 1877 or 1938 instruments.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Glamorgan Archives, 27 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-historical-yearbooks-1969-1993",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-10-25",
+      "answered": "2026-11-10",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does RICS hold historical Year Books or directories for members and firms covering Cardiff, Penarth and the Vale between 1969 and 1993?",
+      "answer": "Yes. RICS said its Library holds historical Year Books for 1969–1993, containing member and firm information, including Cardiff and other Welsh locations. Members are principally listed alphabetically. The volumes can be consulted at the RICS Library in Parliament Square by prior arrangement; copying is subject to retrieval, scanning and copyright arrangements.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 10 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-no-client-instruction-records-for-great-house-farm",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-10-25",
+      "answered": "2026-11-10",
+      "kind": "answered",
+      "status": "not held",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does RICS hold client or instruction records for surveyors, valuers or land agents who acted in connection with Great House Farm?",
+      "answer": "RICS said it searched its currently accessible digital archive for Great House Farm, Tŷ Mawr, Llandough and BP Properties but identified no RICS-held client or instruction records for the site. It explained that RICS would not ordinarily hold the client files of individual surveying practices merely because a surveyor or firm was an RICS member. RICS did identify an external lead: the 1990 archaeological assessment names Debenham Tewson as agents for BP Properties Ltd.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 10 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-site-specific-complaints-and-regulatory-records",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-10-25",
+      "answered": "2026-11-10",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does RICS hold complaint, disciplinary or regulatory records relating specifically to Great House Farm?",
+      "answer": "RICS said complaint and regulatory records are maintained against individual members and regulated firms, not by property or site. It therefore cannot search its historic complaint or regulatory records for complaints relating specifically to Great House Farm. It would not ordinarily confirm or disclose whether concerns were reported against a particular member or firm unless the matter resulted in a published outcome.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 10 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-1988-record-retention-requirements",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-11-12",
+      "answered": "2026-12-01",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Did RICS identify a specific client-file or valuation-record retention period that applied in 1988?",
+      "answer": "No. After a further check of the RICS Rules of Conduct and historical valuation guidance, RICS said it had not identified an RICS requirement in force in 1988 specifying how long client instructions, valuation reports or correspondence had to be retained. The first and second editions of the RICS Manual of Valuation Guidance Notes also contained no specific retention period. The third edition, published in 1992, advised valuers to make and retain legible inspection and valuation notes and records of comparable transactions, but specified no duration. RICS cautioned that the 1992 guidance should not be applied retrospectively to 1988.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 1 December 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-debenham-tewson-chinnocks-successor",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-11-12",
+      "answered": "2026-12-01",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Which present-day organisation is the successor to Debenham Tewson & Chinnocks, and can it confirm whether historic files survive?",
+      "answer": "RICS said Cushman & Wakefield's published corporate history supports the succession: Debenham and Tewson is recorded as a predecessor business; Debenham, Tewson & Chinnocks was listed under the DTZ identity in 1987; the DTZ brand was established in 1993; and DTZ merged with Cushman & Wakefield in 2015. RICS considers Cushman & Wakefield the appropriate present-day successor to approach. That does not establish that the particular Great House Farm files survived or were transferred; C&W would need to confirm that.",
+      "url": "https://www.cushmanwakefield.com/en/about-us/history",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 1 December 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-preservation-request-and-independent-practices",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-10-25",
+      "answered": "2026-11-10",
+      "kind": "answered",
+      "status": "partly answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Did RICS impose a preservation hold on its own records or require member firms to preserve their client files?",
+      "answer": "RICS said it had noted the preservation request and referred it internally, but Knowledge and Information Services could not impose a formal preservation requirement on records held elsewhere within RICS and could not confirm that a formal hold had been imposed. RICS also could not require independent surveying practices to preserve their files on the requester's behalf; any request to a particular firm or successor practice would need to be made directly to that organisation.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 10 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-rics-other-potential-record-holders",
+      "party": "royal-institution-of-chartered-surveyors",
+      "party_name": "Royal Institution of Chartered Surveyors",
+      "asked": "2026-10-25",
+      "answered": "2026-11-10",
+      "kind": "answered",
+      "status": "answered",
+      "pairing": "RICS:022900001630",
+      "ref": "RICS:022900001630",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Which other repositories did RICS identify as potential holders of Great House Farm records?",
+      "answer": "RICS suggested Glamorgan Archives, the National Monuments Record of Wales (including the Coflein archive entry for Great House Farm / Tŷ Mawr), and the Vale of Glamorgan Council's planning records as possible further routes. These are suggested repositories, not confirmation that any particular file is held there.",
+      "url": "https://coflein.gov.uk/en/sites/20182/archives",
+      "refs": [
+        "Gmail correspondence: RICS Knowledge Services, 10 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-museum-wales-95-56h-v-95-64h-accession-clarification",
+      "party": "amgueddfa-cymru-museum-wales",
+      "party_name": "Amgueddfa Cymru – Museum Wales",
+      "asked": "2026-12-01",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "Museum enquiry: 1 December 2026",
+      "ref": "Museum enquiry: 1 December 2026",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Do accession numbers 95.56H and 95.64H refer to the same 1994 excavation deposit or to separate accessions/events?",
+      "answer": "Pending. On 2 December the Museum acknowledged the separate, narrow catalogue enquiry and said it aims to respond by 29 December 2026. The question asks for the full accession-register entries, recorded donor/date/descriptions, and any transfer, re-cataloguing or internal correspondence linking the two numbers. No substantive answer has yet been received.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Amgueddfa Cymru FOI Team, acknowledgement 2 December 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-ihbc-wales-conservation-advice-for-1988-recording",
+      "party": "institute-of-historic-building-conservation",
+      "party_name": "Institute of Historic Building Conservation",
+      "asked": "2026-12-02",
+      "answered": "2026-12-03",
+      "kind": "answered",
+      "status": "redirected",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Can IHBC Wales provide project-specific advice on the adequacy of the 1988–1989 recording of Great House Farm?",
+      "answer": "No. IHBC Wales said it does not provide advice or undertake research for specific projects. It suggested local history groups, the Royal Commission, National Library archives and nearby universities as possible routes to independent help.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: IHBC Wales, 3 December 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-heneb-nomenclature-supplement-research-request",
+      "party": "heneb-former-ggat",
+      "party_name": "Heneb (former GGAT)",
+      "asked": "2026-10-29",
+      "answered": "2026-11-02",
+      "kind": "answered",
+      "status": "redirected",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Would Heneb undertake searches using the supplementary Great House Farm / Tŷ Mawr nomenclature list?",
+      "answer": "Heneb replied on 2 November: “As previously advised, we are unable to undertake research on your behalf.” It did not provide search results or confirm which terms or systems had been checked in response to this supplement. The reply should therefore be recorded as a refusal to undertake requester-led research, not as a substantive finding that no records exist.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Heneb HER Team, 2 November 2026 (private email; not yet publicly catalogued)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-wlga-misdirected-eir-section-195-request",
+      "party": "welsh-local-government-association-data-cymru",
+      "party_name": "Welsh Local Government Association / Data Cymru",
+      "asked": "2026-11-20",
+      "answered": "2026-12-02",
+      "kind": "answered",
+      "status": "redirected",
+      "pairing": "WhatDoTheyKnow correspondence",
+      "ref": "WhatDoTheyKnow correspondence",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Could the Welsh Local Government Association respond to the EIR and section 195 request about HER custody and former GGAT records?",
+      "answer": "The reply said the request had been sent to the wrong organisation: WLGA is not the Welsh Government and cannot respond to EIR or section 195 requests on behalf of Welsh Ministers. It asked what information was sought from WLGA specifically and suggested submitting the statutory request to Welsh Government. The requester then withdrew the statutory requests in respect of WLGA/Data Cymru and said they would resubmit them to Welsh Government. This is a routing correction, not a substantive answer about HER custody.",
+      "url": "https://www.whatdotheyknow.com/request/eir_and_section_195_request_grea",
+      "refs": [
+        "Public WhatDoTheyKnow request page; correspondence with WLGA/Data Cymru"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-moj-clarification-two-29-october-requests-and-review",
+      "party": "ministry-of-justice-hmcts",
+      "party_name": "Ministry of Justice / HMCTS",
+      "asked": "2026-12-01",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "260803049; two requests dated 29 October 2026",
+      "ref": "260803049; two requests dated 29 October 2026",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Has the Ministry of Justice kept the two 29 October 2026 historical court-record requests and internal review 260803049 open after the clarification of 1 December?",
+      "answer": "Pending. On 23 November the Disclosure Team asked which of two 29 October requests the requester wished to withdraw and whether internal review 260803049 should proceed. On 1 December the requester clarified that neither 29 October request should be withdrawn and that the internal review should proceed, and asked the Ministry to confirm the recorded titles and current status or explain whether a fresh submission is required. No substantive confirmation is present in the correspondence reviewed through 3 December.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Ministry of Justice Disclosure Team, clarification sent 1 December 2026 (private email; no reply yet)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-mhclg-clause-178-historic-mixed-demise-long-lease",
+      "party": "ministry-of-housing-communities-and-local-government",
+      "party_name": "Ministry of Housing, Communities and Local Government",
+      "asked": "2026-11-28",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "WDTK request: Great House Farm, Llandough (Sir Herbert of Swansea to Vaughan)",
+      "ref": "WDTK request: Great House Farm, Llandough (Sir Herbert of Swansea to Vaughan)",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does MHCLG hold policy or legislative records explaining whether clause 178 covers a pre-commencement long residential lease that also demises agricultural or estate land?",
+      "answer": "Pending. The narrow FOI request of 28 November 2026 seeks existing, non-privileged policy or legislative records about clause 178(2)(a) and (b), including how the definition interacts with clauses 177 and 180. MHCLG acknowledged the request and said it aims to respond by 30 December 2026. No substantive answer has yet been received.",
+      "url": "https://www.whatdotheyknow.com/request/great_house_farm_llandough_sir_h",
+      "refs": [
+        "Public WhatDoTheyKnow request page; MHCLG acknowledgement"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-cadw-meeting-4-december-1998-excavation-decisions",
+      "party": "cadw-welsh-government",
+      "party_name": "Cadw / Welsh Government",
+      "asked": "2026-12-01",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "",
+      "ref": "",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does Cadw hold a minute, attendance list, note or decision record for the meeting around 4 December 1998 about post-excavation decisions and treatment of the 1994 remains?",
+      "answer": "Pending. A narrow records enquiry was sent on 1 December 2026 asking for any meeting record concerning post-excavation decisions arising from the 1994 Cotswold Archaeological Trust excavation, particularly the decision about reburial or other treatment of the excavated remains. No reply had been received by 3 December.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Cadw records enquiry, 1 December 2026 (private email; no reply yet)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-heneb-prior-knowledge-before-1994-cemetery-excavation",
+      "party": "heneb-former-ggat",
+      "party_name": "Heneb (former GGAT)",
+      "asked": "2026-12-01",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "GGAT02038s; 1990 assessment; GGAT letter 27 July 1992",
+      "ref": "GGAT02038s; 1990 assessment; GGAT letter 27 July 1992",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Does Heneb agree that human remains and significant archaeological potential were known at Great House Farm before the 1994 excavation, even though the cemetery's scale and character were not yet established?",
+      "answer": "Pending. The 1 December enquiry asks Heneb to distinguish the 1990 evaluation's reported disarticulated human remains and medium-to-high archaeological potential, and the 27 July 1992 GGAT warning about significant deposits and human bone, from what the 1994 excavation established about the cemetery's extent, density and character. It also asks whether those earlier records were considered in the anniversary account's description of the discovery as a surprise. No reply had been received by 3 December.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Heneb prior-knowledge enquiry, 1 December 2026 (private email; no reply yet)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    },
+    {
+      "id": "qa-heneb-suggett-1931-letter-1963-museum-and-excavation-review",
+      "party": "heneb-former-ggat",
+      "party_name": "Heneb (former GGAT)",
+      "asked": "2026-12-01",
+      "answered": "",
+      "kind": "pending",
+      "status": "pending",
+      "pairing": "GGAT02038s; RCAHMW Archives 6048943 and 6048945; Museum accession 1963.24 / objects 63.24/1–2",
+      "ref": "GGAT02038s; RCAHMW Archives 6048943 and 6048945; Museum accession 1963.24 / objects 63.24/1–2",
+      "asked_msg": "",
+      "answer_msg": "",
+      "question": "Will Heneb review the HER interpretation against the Suggett note, the 1931 letter, the Museum's 1963 acquisition and the separate 1963 excavation?",
+      "answer": "Pending. The 1 December supplement asks Heneb to clarify the evidential basis for the HER's proposed link between the c.1880 ironwork reported beneath the rear wing and Museum material; confirm whether the full Suggett report contains further qualifications; distinguish the c.1858 Church Farm find account, the 22 November 1931 letter and the 8 February 1963 Museum acquisition; and keep those separate from the 1963 excavation south of the church. No reply had been received by 3 December.",
+      "url": "",
+      "refs": [
+        "Gmail correspondence: Heneb third supplement, 1 December 2026 (private email; no reply yet)"
+      ],
+      "years": [
+        2026
+      ],
+      "case_questions": []
+    }
+  ]
+}
