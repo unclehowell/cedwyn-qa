@@ -51,6 +51,10 @@ async function fromStatic(request, env, q) {
   const url = new URL('/api/qa.json', request.url);
   const res = env.ASSETS ? await env.ASSETS.fetch(url) : await fetch(url);
   const data = await res.json();
+  const extraUrl = new URL('/api/qa-addenda.json', request.url);
+  const extraRes = env.ASSETS ? await env.ASSETS.fetch(extraUrl) : await fetch(extraUrl);
+  const extra = extraRes.ok ? await extraRes.json() : { qa: [] };
+  data.qa = [...(data.qa || []), ...(extra.qa || [])];
   const ts = terms(q);
   const scored = [];
   for (const x of data.qa || []) {
