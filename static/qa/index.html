@@ -139,7 +139,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 14px 40px;color:var(--muted);f
 <footer>
  Answers quote each body's own words where it gave them, with a link to the letter or catalogue entry. “Not held” means the body's search found nothing; it does not show a record never existed. Pending and unanswered questions say so.
  Status is as recorded in the source correspondence. Part of the <a href="https://bucklerfamily.estate/">Tŷ Mawr Campus</a> · <a href="https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/">FOI Reply Register</a> · <a href="https://bpvsbuckler.bucklerfamily.estate/">virtual tour</a>.
- For agents: <a href="/kb.json">kb.json</a> · <a href="/api/qa.json">qa.json</a> · <a href="/api/mcp">/api/mcp</a> · <a href="/api/ask?q=WA231076">/api/ask?q=</a>.
+ For agents: <a href="/kb.json">kb.json (base)</a> · <a href="/qa-addenda.json">Gmail addendum</a> · <a href="/api/qa.json">merged qa.json</a> · <a href="/api/mcp">/api/mcp</a> · <a href="/api/ask?q=WA231076">/api/ask?q=</a>.
 </footer>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -164,7 +164,7 @@ function answerHtml(a){
  return out;}
 function card(x){
  const facts=[['Body',x.body],['Status',x.status+(x.exemption?' ('+x.exemption+')':'')],['Reference',x.reference],['Asked',fmt(x.asked)],['Answered',fmt(x.answered)],['Due',fmt(x.due)]].filter(f=>f[1]);
- const src=(x.sources||[]).map(s=>{const u=safeUrl(s.url);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.label||'Source')+' ↗</a>':'';}).join('');
+ const src=(x.sources||[]).map(s=>{const u=safeUrl(s.url);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.label||'Source')+' ↗</a>':'<span class="mu">'+esc(s.label||'Source')+'</span>';}).join('');
  const when=x.answered?'answered '+fmt(x.answered):(x.asked?'asked '+fmt(x.asked):'');
  return '<details class="qa" id="q-'+esc(x.id)+'" data-id="'+esc(x.id)+'"><summary><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6-1.4-1.4L12.2 12 7.6 7.4z"/></svg><span class="qt">'+hl(x.question)+'<span class="qmeta"><span class="'+cls(x.status)+'">'+esc(x.status)+'</span>'+esc(x.body)+(when?' · '+when:'')+'</span></span></summary>'+
  '<div class="body"><div class="answer">'+answerHtml(x.answer)+'</div><dl class="facts">'+facts.map(f=>'<dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd>').join('')+'</dl>'+(src?'<div class="srcs">'+src+'</div>':'')+
@@ -203,7 +203,7 @@ const QA_INST={"cadw": {"body": "Cadw / Welsh Government"}, "welsh-government": 
 function fromQuery(){try{const p=new URLSearchParams(location.search);let body=p.get('body')||'',q=p.get('q')||'';const inst=(p.get('institution')||'').toLowerCase();if(inst&&QA_INST[inst]){body=QA_INST[inst].body||body;q=QA_INST[inst].q||q;}if(body&&!ALL.some(x=>x.body===body))body='';if(!body&&!q)return false;state={q:q,body:body,status:''};$('q').value=q;render();return true;}catch(e){return false;}}
 function fromHash(){const h=decodeURIComponent(location.hash.replace(/^#/,''));if(h.startsWith('q-')){const id=h.slice(2);if(ALL.some(x=>x.id===id)){state={q:'',body:'',status:''};$('q').value='';render(id);return true;}}return false;}
 window.addEventListener('hashchange',fromHash);
-fetch('/kb.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const freshness=$('data-freshness');const generated=d.meta&&d.meta.generated;if(freshness&&generated){const age=Date.now()-Date.parse(generated+'T00:00:00Z');if(Number.isFinite(age)&&age>72*60*60*1000){freshness.hidden=false;freshness.textContent='Static Q&A snapshot generated '+generated+'. It may omit later correspondence; verify current status against the linked source.';}}ALL=(d.items||[]).map(x=>Object.assign(x,{_hay:[x.question,x.answer,x.body,x.reference,x.status,x.exemption].join(' ').toLowerCase()}));
+Promise.all([fetch('/kb.json',{cache:'no-cache'}).then(r=>r.json()),fetch('/qa-addenda.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{items:[]})]).then(([d,a])=>{const freshness=$('data-freshness');const baseGenerated=d.meta&&d.meta.generated;const addGenerated=a.generated;if(freshness){if(addGenerated){freshness.hidden=false;freshness.textContent='Base Q&A snapshot generated '+baseGenerated+'. Gmail and follow-up correspondence reconciled through '+addGenerated+' ('+(a.items||[]).length+' additional records). The automated refresh does not read Gmail; this supplement is separately maintained.';}else if(baseGenerated){const age=Date.now()-Date.parse(baseGenerated+'T00:00:00Z');if(Number.isFinite(age)&&age>72*60*60*1000){freshness.hidden=false;freshness.textContent='Static Q&A snapshot generated '+baseGenerated+'. It may omit later correspondence; verify current status against the linked source.';}}}ALL=[...(d.items||[]),...(a.items||[])].map(x=>Object.assign(x,{_hay:[x.question,x.answer,x.body,x.reference,x.status,x.exemption].join(' ').toLowerCase()}));
  if(!fromHash()&&!fromQuery())render();}).catch(()=>{$('list').innerHTML='<div class="empty">Could not load the questions. Please refresh.</div>';$('count').textContent='';});
 </script>
 </body>
