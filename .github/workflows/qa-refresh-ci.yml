@@ -49,11 +49,21 @@ jobs:
           import json
           kb=json.load(open('static/qa/qa-addenda.json',encoding='utf-8'))
           api=json.load(open('static/qa/api/qa-addenda.json',encoding='utf-8'))
+          base=json.load(open('static/qa/kb.json',encoding='utf-8'))
+          base_api=json.load(open('static/qa/api/qa.json',encoding='utf-8'))
           items=kb.get('items',[]); rows=api.get('qa',[])
+          updates=kb.get('updates',[]); api_updates=api.get('updates',[])
           assert kb.get('count')==len(items)==len(rows)==api.get('count')
+          assert kb.get('update_count')==len(updates)==len(api_updates)==api.get('update_count')
           assert len({x['id'] for x in items})==len(items)
           assert len({x['id'] for x in rows})==len(rows)
+          assert {x['id'] for x in rows}=={x['id'] for x in items}
+          base_ids={x['id'] for x in base.get('items',[])}
+          base_api_ids={x['id'] for x in base_api.get('qa',[])}
+          assert not ({x['id'] for x in items} & base_ids)
+          assert {x['id'] for x in updates} <= base_ids
+          assert {x['id'] for x in api_updates} <= base_api_ids
+          assert {x['id'] for x in updates}=={x['id'] for x in api_updates}
           assert all(x.get('question') and x.get('answer') is not None and x.get('status') and x.get('sources') for x in items)
-          assert {x['id'][3:] for x in rows}=={x['id'] for x in items}
-          print(f'Addendum validation OK: {len(items)} Q&A records.')
+          print(f'Addendum validation OK: {len(items)} new Q&A records; {len(updates)} base-record updates.')
           PY
