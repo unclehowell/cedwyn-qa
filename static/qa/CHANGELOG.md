@@ -1,5 +1,15 @@
 # Changelog — Great House Farm Q&A
 
+## [0.3.1] - 2026-12-03
+
+### Added and corrected
+- Expanded the curated correspondence supplement to 43 additional Q&A records.
+- Added Audit Wales, Lloyds Banking Group Archives, Open Spaces Society, Collections Trust and Llandough Community Council responses, plus three Welsh Government attachment-only response records awaiting document review.
+- Applied 24 stable-ID status updates to existing Vale of Glamorgan Q&As: 00210772 and 00211463 were reactivated with an 11 December update target; 00211483, 00211484 and 00211557 remain withdrawn.
+- Added a withdrawn record for Vale request 00211722 and made the withdrawn status filterable.
+- Browser, JSON, ask, MCP and GraphQL APIs now merge status updates by stable ID rather than duplicating existing questions.
+
+
 ## Release wiring — 3 December 2026
 - Production target: `qa-datro.bucklerfamily.estate` via Cloudflare Pages project `datro-qa`.
 - Source of truth: `unclehowell/cedwyn-qa`, branch `main`, Pages root directory `static/qa`.
