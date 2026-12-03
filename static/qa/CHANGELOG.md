@@ -1,5 +1,9 @@
 # Changelog — Great House Farm Q&A
 
+## Release wiring — 3 December 2026
+- Production target: `qa-datro.bucklerfamily.estate` via Cloudflare Pages project `datro-qa`.
+- Source of truth: `unclehowell/cedwyn-qa`, branch `main`, Pages root directory `static/qa`.
+
 ## [0.3.0] - 2026-12-03
 
 ### Added
