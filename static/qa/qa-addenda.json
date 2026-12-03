@@ -1,8 +1,8 @@
 {
   "schema": "bucklerfamily-qa-addendum/1",
   "generated": "2026-12-03",
-  "count": 29,
-  "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Email-only sources are explicitly labelled as private correspondence and are not yet public catalogue records.",
+  "count": 43,
+  "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Status updates are overlaid onto existing base records by stable ID. Email-only sources are labelled as private correspondence and are not yet public catalogue records; attachment-only replies remain pending review until their contents are extracted.",
   "items": [
     {
       "id": "defra-supplementary-search-found-no-records",
@@ -525,6 +525,573 @@
           "url": ""
         }
       ]
+    },
+    {
+      "id": "audit-wales-no-1970-1996-audit-records",
+      "body": "Audit Wales",
+      "question": "Does Audit Wales hold external audit records from 1970–1996 about Great House Farm, Tŷ Mawr, village green VG41 or council land dealings at Llandough?",
+      "answer": "No relevant audit records were identified. Audit Wales said it searched its current SharePoint records twice using the supplied terms. It does not operate as an archive for audited bodies and has no separate historic paper-audit store; it would be unusual for it to retain audit records from before 2010. Its searches produced two apparent false positives, recorded separately below. This is a finding about the records Audit Wales currently holds, not proof that the audited councils never held records.",
+      "status": "not held",
+      "kind": "foi",
+      "reference": "IR1038",
+      "asked": "2026-10-20",
+      "answered": "2026-11-13",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Audit Wales Information Officer, substantive response 13 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "audit-wales-retention-and-disposal-schedules",
+      "body": "Audit Wales",
+      "question": "What retention periods applied to Audit Wales financial-audit working papers and performance-audit project records, and can it identify disposal dates for older records?",
+      "answer": "Audit Wales said financial-audit working papers are normally retained for six years after the year of account. Performance-audit project-management records (including plans, issue analysis, client liaison, interview notes and minutes) are normally retained for six years after publication. Records are then disposed of unless identified as historically valuable and offered to an appropriate archive. Audit Wales does not hold individual deletion/disposal records for the 1970–1996 material sought, so it cannot identify the disposal date or who authorised any individual disposal.",
+      "status": "partly answered",
+      "kind": "foi",
+      "reference": "IR1038; Audit Wales Document and Records Management Policy",
+      "asked": "2026-10-20",
+      "answered": "2026-11-13",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Audit Wales Information Officer, 13 November 2026 (private email; not yet publicly catalogued)",
+          "url": "https://audit.wales/sites/default/files/2022-02/Document-record-management-English.pdf"
+        }
+      ]
+    },
+    {
+      "id": "audit-wales-two-false-positive-search-results",
+      "body": "Audit Wales",
+      "question": "What apparent false-positive records did Audit Wales find during its searches for Great House Farm / Tŷ Mawr?",
+      "answer": "Audit Wales disclosed two apparent false positives. First, a 2002–03 document entitled “EASGAF Modulation” contains a “Great House Farm” entry with agreement reference S\\17\\3716 and a start date of 4 August 2003; Audit Wales had no further context and did not consider it relevant. Second, it found a 2002 letter to a Church View Close resident acknowledging issues raised; the resident's name was redacted under section 40(2) FOIA, and Audit Wales had no further context or associated response. Neither item establishes a council land transaction involving Great House Farm.",
+      "status": "answered",
+      "kind": "foi",
+      "reference": "IR1038",
+      "asked": "2026-10-20",
+      "answered": "2026-11-13",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Audit Wales Information Officer, 13 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "lloyds-witness-howe-staff-record-search",
+      "body": "Lloyds Banking Group Archives",
+      "question": "Could Lloyds identify the person provisionally read as “H. R. Howe – Cashier, Lloyds Bank” witnessing the 18 May 1939 Western Ground Rents agreement?",
+      "answer": "No. Lloyds said it checked its staff lists but could not find anyone with the names supplied. It cautioned that its staff records are not extant, so the search cannot establish that the person did not exist or conclusively identify the witness. Lloyds also said it does not take customer records into its archive and has few day-to-day branch transaction records. The witness reading remains provisional and unverified.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "DBDT/123/7; Lloyds Group Archives enquiry",
+      "asked": "2026-11-20",
+      "answered": "2026-11-27",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Lloyds Group Archives, 27 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "lloyds-western-ground-rents-mountjoy-banking-records",
+      "body": "Lloyds Banking Group Archives",
+      "question": "Does Lloyds hold records showing whether Western Ground Rents Ltd or Mountjoy Ltd banked with Lloyds or received the 1939 rent payments through a Lloyds branch?",
+      "answer": "Lloyds searched its catalogue for Western Ground Rents Ltd and Mountjoy Ltd and found no results. It said a search for a company's banking relationship is not feasible without knowing the branch. Routine customer statements and day-to-day transaction records were not deposited with Group Archives. Corporate customers can appear in centralised minute books, but for most of the twentieth century those books were indexed by branch, so Lloyds could not search them without the branch. It confirmed that there is no other Lloyds Banking Group archive. This does not establish whether the rent was paid through another bank or whether records survive elsewhere.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "DBDT/123/7; Lloyds Group Archives enquiry",
+      "asked": "2026-11-20",
+      "answered": "2026-12-01",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Lloyds Group Archives, 30 November and 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "lloyds-national-archives-and-london-archives-referrals",
+      "body": "Lloyds Banking Group Archives",
+      "question": "What alternative archival leads did Lloyds identify for Western Ground Rents Ltd, and do they relate to Llandough?",
+      "answer": "Lloyds directed the requester to The National Archives Discovery search results for “Western Ground Rents Ltd”, but did not identify a specific catalogue reference or confirm that the results contain banking or payment records. It also identified London Archives collection E/NOR. Lloyds explained that E/NOR concerns the Northampton Road / Canonbury estate and its twentieth-century administration; it notes that parts of that estate were sold by the Northampton trustees to Western Ground Rents and the Oriel Property Trust by 1954. Lloyds considered that collection unrelated to the Llandough enquiry. These are search leads, not evidence that a relevant Llandough banking record survives.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "DBDT/123/7; London Archives E/NOR",
+      "asked": "2026-11-20",
+      "answered": "2026-12-01",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Lloyds Group Archives, 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": "https://discovery.nationalarchives.gov.uk/results/r?_q=%22Western+Ground+rents+ltd%22"
+        }
+      ]
+    },
+    {
+      "id": "open-spaces-society-vg41-and-leckwith-records",
+      "body": "Open Spaces Society",
+      "question": "Does the Open Spaces Society hold records of the VG41 village-green registration, commons objections or access disputes at Llandough / Leckwith?",
+      "answer": "No. The Open Spaces Society said it had nothing in its records relating to the enquiry and suggested the Museum of English Rural Life (MERL) as the best next repository. This is a search result for the Society's own records, not a finding about MERL's holdings.",
+      "status": "not held",
+      "kind": "other",
+      "reference": "VG41; Commons Registration Act 1965",
+      "asked": "2026-11-02",
+      "answered": "2026-11-03",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Open Spaces Society, 3 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "collections-trust-spectrum-accession-entry-and-deaccession-records",
+      "body": "Collections Trust",
+      "question": "What museum records should exist for objects removed from Great House Farm if they were accessioned, entered but not accessioned, or later deaccessioned?",
+      "answer": "Collections Trust explained that an accessioned object should have an accession-register entry (often originally handwritten) and a catalogue record stating what the object is, when it entered the collection and where it came from. If deaccessioned, the original register and catalogue entry should normally remain, annotated with disposal details. If an object entered a museum but was never accessioned, an object-entry form, daybook or equivalent receipt record may exist, often with an entry number. Material from the late 1980s may first have been recorded on card indexes. Collections Trust identified Spectrum procedures for Object entry, Acquisition and accessioning, and Inventory, but stressed that Spectrum 5.1 was created in 2017 and updated in 2022; it is not the standard that would have applied in the 1980s. It also cautioned that historic documentation can be incomplete and that the museum itself is best placed to identify what survives.",
+      "status": "answered",
+      "kind": "other",
+      "reference": "Collections Trust provenance enquiry",
+      "asked": "2026-12-02",
+      "answered": "2026-12-03",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Collections Trust, 3 December 2026 (private email; not yet publicly catalogued)",
+          "url": "https://collectionstrust.org.uk/spectrum/procedures/object-entry-spectrum-5-0/"
+        }
+      ]
+    },
+    {
+      "id": "llandough-cc-draft-minutes-amendments-27-october",
+      "body": "Llandough Community Council",
+      "question": "Would the Clerk amend the draft minutes of the 22 October 2026 meeting to record the proposed corrections and additions?",
+      "answer": "The Clerk acknowledged the proposed amendments but said he was unable to make them. He said the accuracy of the draft minutes was a matter for the Council to consider at its next meeting. He also explained that it was not the Council's practice to list the Clerk or Councillor Carroll among attendees because neither was a Council member. This is the Clerk's position, not confirmation that the Council subsequently adopted or rejected each amendment.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "Council meeting 22 October 2026; draft minutes correspondence",
+      "asked": "2026-10-27",
+      "answered": "2026-10-27",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Paul Egan, Clerk to Llandough Community Council, 27 October 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "llandough-cc-22-october-foi-three-responses-pending-review",
+      "body": "Llandough Community Council",
+      "question": "What did Llandough Community Council disclose in response to the FOI request about the 22 October 2026 meeting, remote-only arrangements and Great House Farm records?",
+      "answer": "Pending review. WhatDoTheyKnow notifications show three new Council responses published on 11, 17 and 18 November 2026 (incoming references 3626040, 3632892 and 3635042). The 18 November notification also records that the Council had delayed its response. The Gmail notifications contain links only, not the response text, and the published messages could not be retrieved during this reconciliation. No substantive answer is therefore recorded until those three replies are read.",
+      "status": "pending",
+      "kind": "pending",
+      "reference": "WDTK incoming-3626040; incoming-3632892; incoming-3635042",
+      "asked": "2026-10-20",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail notifications from WhatDoTheyKnow, 11, 17 and 18 November 2026; response text still to be reviewed",
+          "url": "https://www.whatdotheyknow.com/request/meeting_of_22_october_2026_remot"
+        }
+      ]
+    },
+    {
+      "id": "welsh-gov-atisn-26-0009-response-and-five-disclosure-documents-review",
+      "body": "Welsh Government / Cadw",
+      "question": "What existing records did Welsh Government disclose in response to ATISN 26-0009 about the records behind the 1988 listing-file disposal finding?",
+      "answer": "Response received but not yet reviewed. On 6 November 2026 Cadw sent a response letter and five separate “for release” PDF documents. The Gmail message contains the attachment names but not their contents. The answer must remain pending until the response letter and five disclosed documents are extracted and checked; no conclusion about what they establish is recorded here.",
+      "status": "pending",
+      "kind": "pending",
+      "reference": "ATISN 26-0009",
+      "asked": "2026-10-10",
+      "answered": "2026-11-06",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Cadw response email with six PDF attachments, 6 November 2026 (private source; attachment text not yet extracted)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "welsh-gov-atisn-26-0075-response-letter-review",
+      "body": "Welsh Government / Cadw",
+      "question": "What did Welsh Government disclose in its response to ATISN 26-0075 about registered-file status, property and deeds, wartime farm records, and compulsory-purchase or stopping-up orders?",
+      "answer": "Response received but not yet reviewed. On 16 November 2026 Cadw sent “ATISN 26-0075 - 2026-11-16 - Response Letter.pdf”. The Gmail message contains the attachment name but not the PDF text. The substantive answer remains pending extraction and review; it should not be inferred from the request or acknowledgement email.",
+      "status": "pending",
+      "kind": "pending",
+      "reference": "ATISN 26-0075",
+      "asked": "2026-10-19",
+      "answered": "2026-11-16",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Cadw response email with PDF attachment, 16 November 2026 (private source; attachment text not yet extracted)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "welsh-gov-atisn-26-0080-retention-schedule-disclosure-review",
+      "body": "Welsh Government",
+      "question": "What did Welsh Government disclose under ATISN 26-0080 about retention and destruction schedules?",
+      "answer": "Response received but not yet reviewed. On 26 November 2026 the Welsh Government Business Management Unit sent “ATISN 26-0080 - Disclosure.pdf”. The Gmail message contains only the acknowledgement and attachment name, not the disclosure text. The answer remains pending until the PDF is extracted and checked; no substantive conclusion is recorded here.",
+      "status": "pending",
+      "kind": "pending",
+      "reference": "ATISN 26-0080",
+      "asked": "2026-11-26",
+      "answered": "2026-11-26",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Welsh Government response email with PDF attachment, 26 November 2026 (private source; attachment text not yet extracted)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "vale-00211722-vg41-1958-planning-and-council-works-withdrawn",
+      "body": "Vale of Glamorgan Council",
+      "question": "What records did the Council hold about village green VG41, the 19 November 1958 planning committee meeting and Council works on the VG41 land?",
+      "answer": "Withdrawn before a substantive response. The Council logged this supplement as a separate EIR request, reference 00211722, received 18 October 2026, and extended the response date to 14 December 2026. The requester withdrew it on 19 November 2026 as part of the year-end closure of outstanding requests. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it did not ask for records or correspondence to be deleted or destroyed.",
+      "status": "withdrawn",
+      "kind": "eir",
+      "reference": "00211722",
+      "asked": "2026-10-18",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council request acknowledgement and year-end withdrawal, 19 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
     }
-  ]
+  ],
+  "updates": [
+    {
+      "id": "can-the-council-identify-the-three-missing-appendices-to-the-great-hou",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "will-the-council-disclose-the-three-missing-great-house-farm-planning",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-statutory-response-date-for-foi-eir-00211557-remain-on-or-abo",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "has-the-council-described-what-further-documentation-was-located-in-it",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "has-the-council-confirmed-that-documentation-found-in-its-further-sear",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "will-the-council-release-disclosable-material-from-its-further-search",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "what-did-the-councils-planning-register-show-for-89-01396-out-and-92-0",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-appendix-b-the-further-ggat-comments-to-the-offi",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-its-october-1990-confirmation-that-condition-17",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-the-1993-94-papers-on-whether-condition-18-was-d",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "did-the-council-make-and-record-an-environmental-assessment-screening",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "what-statutory-consultation-route-applied-to-89-01396-out-given-the-si",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-the-september-1992-reserved-matters-approval-for",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "who-removed-the-commemorative-tree-planted-at-great-house-farm-and-und",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-the-complete-county-engineer-consultation-respon",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-records-of-when-nra-and-county-engineer-response",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-records-on-how-the-1990-evaluation-informed-appl",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-a-document-explaining-the-change-from-18-to-20-d",
+      "status": "withdrawn",
+      "answer": "Withdrawn by the requester on 19 November 2026 as part of the year-end closure of outstanding Vale of Glamorgan information requests. No substantive response is recorded under this reference. The withdrawal asked the Council to stop further searches and not prepare a substantive response; it expressly did not ask the Council to delete, destroy or alter records or correspondence and did not withdraw any separate preservation notice.",
+      "answered": "2026-11-19",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, year-end withdrawal of 19 November 2026 and correction of 1 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-correspondence-on-the-retention-preservation-or",
+      "status": "pending",
+      "answer": "This internal-review matter was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision about the 1989 planning-file representations and appendices remains outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "did-the-council-consider-issuing-a-building-preservation-notice-for-gr",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-outcome-of-the-councils-internal-review-of-eir-case-002107",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-vale-of-glamorgan-council-hold-records-relating-to-the-case-b",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "why-did-cadw-not-place-a-statutory-schedule-or-protection-order-on-gre",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "does-the-council-hold-records-on-great-house-farms-ownership-occupatio",
+      "status": "pending",
+      "answer": "The internal review was reactivated on 1 December 2026 after the requester corrected the 19 November year-end withdrawal. The Council acknowledged the correction and said it would reactivate the review and be in touch by Friday 11 December 2026. The substantive review decision, the September 2026 documentation and the preservation questions remain outstanding.",
+      "answered": "2026-12-01",
+      "due": "2026-12-11",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Vale of Glamorgan Council, 1 December 2026 reactivation acknowledgement; Council promised an update by 11 December 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "update_count": 24
 }
