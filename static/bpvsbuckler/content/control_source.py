@@ -23,7 +23,7 @@ shown as overdue by the page itself.
 import json
 import os
 
-AS_AT = '2026-10-07'
+AS_AT = '2026-12-05'
 SITE = 'https://bpvsbuckler.bucklerfamily.estate'
 WIKI = 'https://greathousefarmwiki.wordpress.com'
 RAC = WIKI + '/records-access-chronology/'
