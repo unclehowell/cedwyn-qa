@@ -112,7 +112,7 @@ footer{max-width:900px;margin:0 auto;padding:10px 14px 40px;color:var(--muted);f
 .dashboard{padding:22px 0 8px}
 .dash-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 2px 14px}
 .dash-head h2{margin:0;color:var(--ink);font-size:1.2rem;letter-spacing:-.02em}
-.dash-head p{margin:3px 0 0;color:var(--muted);font-size:.82rem}
+.dash-head p{margin:3px 0 0;color:var(--muted);font-size:.82rem}.hero .dash-head h2{color:#fff}.hero .dash-head p{color:rgba(255,255,255,.76)}
 .dash-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
 .metric{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0;box-shadow:0 5px 18px rgba(20,45,80,.045)}
 .metric-top{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.055em}
@@ -243,7 +243,7 @@ function chips(){
 function renderDashboard(){
  const total=ALL.length, counts={};const bodies={};
  ALL.forEach(x=>{counts[x.status]=(counts[x.status]||0)+1;bodies[x.body]=(bodies[x.body]||0)+1;});
- const responded=total-(counts.pending||0)-(counts['no reply']||0)-(counts.open||0);
+ const responded=['answered','partly answered','not held','refused','redirected','contested','statement only'].reduce((n,s)=>n+(counts[s]||0),0);
  const fully=counts.answered||0,bodyCount=Object.keys(bodies).length;
  const pct=n=>total?Math.round(n/total*100):0;
  const metrics=[
