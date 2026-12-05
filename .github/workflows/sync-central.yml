@@ -1,6 +1,6 @@
 name: sync-central
 # This webapp's own data store. data/central.json holds only the central-catalogue fields the page shows (id, kind, title,
-# date, status, page) for the record IDs cited in the Q&A Hall files (every served *.html, *.json, *.js, *.xml, *.txt), pulled
+# date, status, page) for the record IDs cited in the Q&A files (every served *.html, *.json, *.js, *.xml, *.txt), pulled
 # read-only from the central catalogue by tools/sync_central.py; served at /qa/data/central.json. It is derived: never edited by hand.
 # Runs in Actions only (the repo is too large to clone on an agent box). Every 6 hours and on demand; never force-pushes.
 # If the repo is ever put back in mirror mode (split-repos.json), mirror.yml's rsync removes tools/ and data/; this job then
