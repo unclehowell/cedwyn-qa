@@ -5462,126 +5462,126 @@
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "When were YHL/PO/JO/10/11/2536 records transferred to TNA, and what is the accession/transfer reference?",
-      "answer": "No reply has been received to this part of the internal review request, which asked The National Archives to confirm the date the physical records in YHL/PO/JO/10/11/2536 were transferred into its custody and to supply the accession/transfer reference.",
+      "answer": "TNA's internal review dated 18 November 2026 says YHL/PO/JO/10/11/2536 forms part of the Parliamentary Archives collection made available to TNA between December 2025 and June 2026 following a large-scale relocation managed by Parliament. The record was included in a list of relocated records supplied to TNA on 22 September 2025. TNA does not hold information on the precise date the physical relocation occurred. The review does not give a separate item-level accession/transfer number. The 20 May 2026 date is the Discovery catalogue publication date, not the physical transfer date.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "partly answered"
     },
     {
       "id": "does-the-transfer-paperwork-for-yhl-po-jo-10-11-2536-name-the-transfer",
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "Does the transfer paperwork for YHL/PO/JO/10/11/2536 name the transferring body, held by TNA by August 2026?",
-      "answer": "No reply has been received. The internal review asked whether the transfer paperwork identifies the body that transferred the records and whether the physical records were already in The National Archives' custody at the time of the earlier August 2026 enquiries.",
+      "answer": "TNA says the relocation was managed by Parliament and that the record forms part of the Parliamentary Archives collection made available at TNA between December 2025 and June 2026. TNA explains that moves involved transfers both directly to the repositories at Kew and to other storage facilities. The review does not identify the specific transferring office or person for this record, nor confirm whether this item moved directly to Kew or via another storage facility. The 22 September 2025 list is the only item-specific transfer-list fact stated.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "partly answered"
     },
     {
       "id": "does-the-20-may-2026-date-for-yhl-po-jo-10-11-refer-only-to-the-public",
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "Does the 20 May 2026 date for YHL/PO/JO/10/11 refer only to the publication of catalogue metadata on Discovery?",
-      "answer": "No reply has been received to this question, which asked The National Archives to clarify whether 20 May 2026 marks solely the publication date of catalogue metadata rather than any transfer or release of the physical records.",
+      "answer": "Yes. TNA's internal review expressly confirms that 20 May 2026 is the date the catalogue entry was published on its online catalogue, Discovery. It is not the physical transfer date. TNA says the record was on a relocation list supplied to it on 22 September 2025 and that the physical move occurred at an unknown date within the December 2025–June 2026 relocation period.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "answered"
     },
     {
       "id": "why-was-bp-properties-ltd-excluded-from-the-national-archives-initial",
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "Why was BP Properties Ltd excluded from The National Archives' initial search, and is there a search log or audit trail?",
-      "answer": "No reply has been received. The internal review asked why BP Properties Ltd, named in the original request, was excluded from the initial search of the four property/location terms within the PRO and RW series, and whether a search log or audit trail exists for that search.",
+      "answer": "TNA's internal review confirms that the earlier enquiry was handled by records collection specialists and was limited to the initial four search terms within the PRO and RW series. It says the searches relating to the 13 August request took place on 2 September 2026 and were conducted by the Knowledge & Information Management Team and records collection specialists. The review does not explain why BP Properties Ltd, although named in the request, was not included as an initial search term, nor does it provide the underlying search log or a full audit record.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "partly answered"
     },
     {
       "id": "were-any-searches-run-between-20-may-2026-and-13-august-2026-that-incl",
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "Were any searches run between 20 May 2026 and 13 August 2026 that included 'BP Properties Ltd' or the case title?",
-      "answer": "No reply has been received to this question about whether any searches were conducted between 20 May 2026 and 13 August 2026 that included the terms 'BP Properties Ltd' or the case title.",
+      "answer": "TNA's review identifies the relevant searches for the 13 August 2026 request as having taken place on 2 September 2026. It does not answer whether any searches were conducted between 20 May and 13 August 2026, or whether those earlier searches used BP Properties Ltd or the case title. That interval remains unresolved.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "partly answered"
     },
     {
       "id": "do-bp-properties-v-buckler-transfer-records-show-prior-custody-direct",
       "party": "the-national-archives",
       "party_name": "The National Archives",
       "asked": "2026-09-25",
-      "answered": null,
+      "answered": "2026-12-02",
       "kind": "pending",
       "pairing": "CAS-347296-M0V4Y1",
       "ref": "CAS-347296-M0V4Y1",
       "asked_msg": "",
       "answer_msg": "",
       "question": "Do BP Properties v Buckler transfer records show prior custody, direct transfer, or material withheld/destroyed?",
-      "answer": "No reply has been received. The internal review asked whether the transfer records show the date of transfer, previous custody, whether the material came directly from the Parliamentary Archives, and whether any associated material was excluded, withheld, destroyed or retained elsewhere, and requested that any 'not held' answer distinguish between records never transferred, transferred elsewhere, destroyed/disposed of, or simply lacking a discoverable catalogue reference.",
+      "answer": "TNA confirms that the record forms part of the Parliamentary Archives collection relocated to TNA between December 2025 and June 2026, in a relocation managed by Parliament, and that it was included in a list supplied to TNA on 22 September 2025. TNA says the moves included transfers directly to Kew and to other storage facilities, but does not say which route this record followed. The review gives no item-level chain of custody and does not say whether associated papers were excluded, withheld, retained elsewhere or destroyed. Those questions remain open.",
       "url": "https://greathousefarmwiki.wordpress.com/records-access-chronology/foi-reply-register/",
       "refs": [],
       "years": [
         "2026"
       ],
       "case_questions": [],
-      "status": "no reply"
+      "status": "partly answered"
     },
     {
       "id": "what-search-terms-did-the-national-archives-use-when-looking-for-recor",
@@ -7360,7 +7360,7 @@
       "asked_msg": "",
       "answer_msg": "",
       "question": "What did the courts actually decide in 1986–88: ownership, or only possession?",
-      "answer": "The Court of Appeal decided a claim for possession and a defence of adverse possession: it found adverse possession from 1955 but held time was stopped by the 1962 action and the 1974 letters made the occupation permissive. It did not try Mary's 1974 ownership plea. The House of Lords refused leave in March 1988; its judicial papers are YHL/PO/JO/10/11/2536 at TNA, catalogued only on 20 May 2026.\n\nPoints for:\n• BP Properties Ltd v Buckler [1987] EWCA Civ 2\n• TNA CAS-347296-M0V4Y1 (Judicial Papers A–C 1–63)\n\nRecords still to check:\n• Inspect YHL/PO/JO/10/11/2536 at Kew\n• TNA internal review of CAS-347296 (custody and search history)",
+      "answer": "The Court of Appeal decided a claim for possession and a defence of adverse possession: it found adverse possession from 1955 but held time was stopped by the 1962 action and the 1974 letters made the occupation permissive. It did not try Mary's 1974 ownership plea. The Court of Appeal refused leave on 31 July 1987; a further House of Lords petition followed, with the reported refusal dated 3 March 1988. TNA identifies the surviving judicial papers as YHL/PO/JO/10/11/2536 within Judicial Papers A–C 1–63. TNA's internal review dated 18 November 2026 (received 2 December) confirms the record was on a relocation list supplied on 22 September 2025; the Parliamentary Archives collection was moved to TNA between December 2025 and June 2026, but the precise physical move date is unknown. The 20 May 2026 date is Discovery catalogue publication, not transfer. The papers, including Item 19, have not yet been inspected, so their contents, any reasons, and the existence of related or separated enclosures remain unresolved.\\n\\nPoints for:\\n• BP Properties Ltd v Buckler [1987] EWCA Civ 2\\n• TNA CAS-347296-M0V4Y1 / internal review CAS-356384-B2F5L9 (18 November 2026)\\n\\nRecords still to check:\\n• Inspect YHL/PO/JO/10/11/2536 at Kew (four working days' production notice; no paid copy order authorised)\\n• Obtain Item 19 and any associated Appeal Committee minutes, memoranda, petition papers, plans and enclosures\\n• Ask about parallel or retained papers and item-level transfer documentation",
       "url": "https://bpvsbuckler.bucklerfamily.estate/?event=ghf-19860710-1",
       "refs": [],
       "years": [],

@@ -233,15 +233,17 @@
         "ghf-20260923-1"
       ],
       "status": "documented",
-      "answer": "The Court of Appeal decided a claim for possession and a defence of adverse possession: it found adverse possession from 1955 but held time was stopped by the 1962 action and the 1974 letters made the occupation permissive. It did not try Mary's 1974 ownership plea. The House of Lords refused leave in March 1988; its judicial papers are YHL/PO/JO/10/11/2536 at TNA, catalogued only on 20 May 2026.",
+      "answer": "The Court of Appeal decided a claim for possession and a defence of adverse possession: it found adverse possession from 1955 but held time was stopped by the 1962 action and the 1974 letters made the occupation permissive. It did not try Mary's 1974 ownership plea. The Court of Appeal refused leave on 31 July 1987; a further House of Lords petition followed, and the reported refusal is dated 3 March 1988. TNA identifies the surviving judicial papers as YHL/PO/JO/10/11/2536 within Judicial Papers A–C 1–63. TNA's internal review dated 18 November 2026 (received 2 December) confirms the record was on a relocation list supplied on 22 September 2025; the Parliamentary Archives collection was moved to TNA between December 2025 and June 2026, but the precise physical move date is unknown. The 20 May 2026 date is Discovery catalogue publication, not transfer. The papers, including Item 19, have not yet been inspected, so their contents, any reasons, and the existence of related or separated enclosures remain unresolved.",
       "for": [
         "BP Properties Ltd v Buckler [1987] EWCA Civ 2",
-        "TNA CAS-347296-M0V4Y1 (Judicial Papers A–C 1–63)"
+        "TNA CAS-347296-M0V4Y1 / internal review CAS-356384-B2F5L9 (18 November 2026)",
+        "TNA catalogue: YHL/PO/JO/10/11/2536"
       ],
       "against": [],
       "next": [
-        "Inspect YHL/PO/JO/10/11/2536 at Kew",
-        "TNA internal review of CAS-347296 (custody and search history)"
+        "Inspect YHL/PO/JO/10/11/2536 at Kew (four working days' production notice; no paid copy order authorised)",
+        "Obtain Item 19 and any associated Appeal Committee minutes, memoranda, petition papers, plans and enclosures",
+        "TNA transfer-list / custody record and any Parliamentary Archives parallel or retained papers"
       ],
       "match": [
         "EWCA Civ",
@@ -530,6 +532,33 @@
         "EV-0013",
         "EV-0014",
         "EV-0015"
+      ]
+    },
+    {
+      "id": "cq-tna-transfer",
+      "question": "What does The National Archives' internal review establish about the transfer and search history for YHL/PO/JO/10/11/2536?",
+      "scenes": [
+        "ghf-20260923-1"
+      ],
+      "status": "documented",
+      "answer": "TNA's internal review dated 18 November 2026 says the record forms part of the Parliamentary Archives collection made available to TNA between December 2025 and June 2026 in a relocation managed by Parliament. The record was included in a list of relocated records supplied to TNA on 22 September 2025. TNA does not hold information about the precise date the physical relocation occurred. The 20 May 2026 date is when the Discovery catalogue entry was published. TNA says the relevant searches occurred on 2 September 2026, conducted by the Knowledge & Information Management Team and records collection specialists; the earlier enquiry was limited to the initial four search terms and the PRO and RW series. TNA concluded that no further information was held within the criteria of the request received 13 August 2026. This does not disclose the contents of Item 19 or establish whether related papers were separated, retained elsewhere or destroyed.",
+      "for": [
+        "TNA internal review CAS-356384-B2F5L9, dated 18 November 2026",
+        "TNA email of 2 December 2026"
+      ],
+      "against": [],
+      "next": [
+        "Inspect YHL/PO/JO/10/11/2536 at Kew",
+        "Ask for Item 19 contents and related committee papers; ask about parallel/retained material and enclosures"
+      ],
+      "match": [
+        "CAS-347296-M0V4Y1",
+        "CAS-356384-B2F5L9",
+        "YHL/PO/JO/10/11/2536",
+        "transfer",
+        "relocation",
+        "20 May 2026",
+        "Item 19"
       ]
     }
   ]

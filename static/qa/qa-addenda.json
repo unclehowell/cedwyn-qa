@@ -1,7 +1,7 @@
 {
   "schema": "bucklerfamily-qa-addendum/1",
   "generated": "2026-12-03",
-  "count": 43,
+  "count": 44,
   "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Status updates are overlaid onto existing base records by stable ID. Email-only sources are labelled as private correspondence and are not yet public catalogue records; attachment-only replies remain pending review until their contents are extracted.",
   "items": [
     {
@@ -774,6 +774,24 @@
       "sources": [
         {
           "label": "Gmail correspondence: Vale of Glamorgan Council request acknowledgement and year-end withdrawal, 19 November 2026 (private email; not yet publicly catalogued)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "tna-house-of-lords-transfer-and-item-19",
+      "body": "The National Archives / Parliamentary Archives",
+      "question": "What does TNA's internal review establish about the transfer, catalogue date and search history for the House of Lords papers in BP Properties Ltd v Buckler, and what remains unknown about Item 19?",
+      "answer": "TNA's internal review dated 18 November 2026 (sent to the requester on 2 December) says YHL/PO/JO/10/11/2536 forms part of the Parliamentary Archives collection made available at TNA between December 2025 and June 2026 following a relocation managed by Parliament. The record was included in a list of relocated records supplied to TNA on 22 September 2025. TNA does not hold information on the precise date the physical relocation occurred. The 20 May 2026 date is the date the Discovery catalogue entry was published, not the transfer date. TNA says the relevant searches occurred on 2 September 2026, conducted by the Knowledge & Information Management Team and records collection specialists; the earlier enquiry was limited to the initial four search terms and the PRO and RW series. TNA concluded that no further information was held within the criteria of the request received on 13 August 2026. The review does not disclose what Item 19 contains, whether it includes reasons or annotations, or whether related papers were separated, retained elsewhere or destroyed. Those questions require inspection and a further repository-level answer.",
+      "status": "answered",
+      "kind": "foi",
+      "reference": "CAS-347296-M0V4Y1; internal review CAS-356384-B2F5L9; YHL/PO/JO/10/11/2536",
+      "asked": "2026-09-25",
+      "answered": "2026-12-02",
+      "due": "",
+      "sources": [
+        {
+          "label": "The National Archives internal review, 18 November 2026, supplied by email on 2 December 2026 (private correspondence and PDF attachment)",
           "url": ""
         }
       ]
