@@ -247,11 +247,11 @@ function renderDashboard(){
  const fully=counts.answered||0,bodyCount=Object.keys(bodies).length;
  const pct=n=>total?Math.round(n/total*100):0;
  const metrics=[
-  {label:'Responses received',value:responded,percent:pct(responded),colour:'var(--blue)',detail:'Answered, partly answered, not held, refused or otherwise responded'},
-  {label:'Fully answered',value:fully,percent:pct(fully),colour:'var(--green)',detail:'Questions explicitly recorded as answered'},
-  {label:'Bodies covered',value:bodyCount,percent:100,colour:'var(--cyan)',detail:'Distinct bodies and case-research category'}
+  {label:'Responses received',value:responded,percent:pct(responded),centre:pct(responded)+'%',unit:'of questions',colour:'var(--blue)',detail:'Answered, partly answered, not held, refused or otherwise responded'},
+  {label:'Fully answered',value:fully,percent:pct(fully),centre:pct(fully)+'%',unit:'of questions',colour:'var(--green)',detail:'Questions explicitly recorded as answered'},
+  {label:'Bodies covered',value:bodyCount,percent:100,centre:String(bodyCount),unit:'bodies',colour:'var(--cyan)',detail:'Distinct bodies and case-research category'}
  ];
- $('dash-metrics').innerHTML=metrics.map(m=>'<article class="metric"><div class="metric-top">'+esc(m.label)+'</div><div class="metric-content"><div class="gauge" style="--pct:'+m.percent+';--gauge-color:'+m.colour+'"><div class="gauge-core"><strong>'+m.percent+'%</strong><span>of questions</span></div></div><div class="metric-copy"><strong>'+m.value.toLocaleString('en-GB')+'</strong><span>'+esc(m.detail)+'</span></div></div><div class="metric-foot">'+total.toLocaleString('en-GB')+' total records in this snapshot</div></article>').join('');
+ $('dash-metrics').innerHTML=metrics.map(m=>'<article class="metric"><div class="metric-top">'+esc(m.label)+'</div><div class="metric-content"><div class="gauge" style="--pct:'+m.percent+';--gauge-color:'+m.colour+'"><div class="gauge-core"><strong>'+m.centre+'</strong><span>'+m.unit+'</span></div></div><div class="metric-copy"><strong>'+m.value.toLocaleString('en-GB')+'</strong><span>'+esc(m.detail)+'</span></div></div><div class="metric-foot">'+total.toLocaleString('en-GB')+' total records in this snapshot</div></article>').join('');
  const statusKeys=STATUS_ORDER.filter(s=>counts[s]);
  const maxStatus=Math.max(1,...statusKeys.map(s=>counts[s]));
  $('dash-status-chart').innerHTML=statusKeys.map(s=>'<button class="chart-row" data-status="'+esc(s)+'" aria-label="Filter by '+esc(s)+', '+counts[s]+' questions"><span class="chart-label">'+esc(s)+'</span><span class="bar-track"><span class="bar-fill" style="display:block;width:'+(counts[s]/maxStatus*100)+'%"></span></span><span class="chart-value">'+counts[s]+'</span></button>').join('');
