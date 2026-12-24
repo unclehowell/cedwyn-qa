@@ -1,7 +1,7 @@
 {
   "schema": "bucklerfamily-qa-addendum/1",
-  "generated": "2026-12-03",
-  "count": 44,
+  "generated": "2026-12-24",
+  "count": 52,
   "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Status updates are overlaid onto existing base records by stable ID. Email-only sources are labelled as private correspondence and are not yet public catalogue records; attachment-only replies remain pending review until their contents are extracted.",
   "items": [
     {
@@ -792,6 +792,150 @@
       "sources": [
         {
           "label": "The National Archives internal review, 18 November 2026, supplied by email on 2 December 2026 (private correspondence and PDF attachment)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-1988-transmission-identification",
+      "body": "ITV Cymru Wales",
+      "question": "For the separate 30 November 1988 eviction/injunction report and 5 December 1988 demolition report, what were the exact transmission dates, programme names, times, durations and running-order positions, and did each item actually air?",
+      "answer": "ITV's 15 December response did not answer the transmission particulars or confirm whether the separate 5 December report aired. It said Cat DV provides access to old broadcast records and that Owain Meredith had shared as much as exists on Cat DV. The transmission questions remain unanswered; the NLW catalogue description and a later viewing copy are not by themselves proof of transmission.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October and 15 December 2026",
+      "asked": "2026-10-16",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-surviving-1988-broadcast-material",
+      "body": "ITV Cymru Wales",
+      "question": "Which complete broadcasts, off-transmission masters, viewing copies, rushes, outtakes, alternative edits, edit histories, transmission logs, photographs, metadata and other versions survive for the 30 November and 5 December 1988 reports, and where is each held?",
+      "answer": "ITV says its entire archive was transferred from Culverhouse Cross to the National Library of Wales in 2012 and nothing remains at its Cardiff Bay office. It says Cat DV records broadcast information and information about tapes/film now held by NLW. It has not identified the particular surviving materials, versions, physical carriers, accession references or search scope. This is a partial general answer, not an item-level inventory.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October and 15 December 2026",
+      "asked": "2026-10-16",
+      "answered": "2026-12-15",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-development-value-edit-cut",
+      "body": "ITV Cymru Wales",
+      "question": "Was the abrupt cut following the reference to Great House Farm as prime development land overlooking Cardiff Bay present in the original 1988 broadcast, or introduced in a later viewing copy or edit?",
+      "answer": "No answer identified. ITV's 15 December response did not address the cut, identify the version viewed or describe any comparison of broadcast and archive copies.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October 2026",
+      "asked": "2026-10-16",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-nicola-heywood-thomas-footage",
+      "body": "ITV Cymru Wales",
+      "question": "Was relevant footage involving presenter Nicola Heywood-Thomas broadcast, and do alternative versions, related footage or editorial records concerning that material survive?",
+      "answer": "No answer identified. ITV's 15 December response did not address whether this footage aired, whether other versions survive or whether related editorial records exist.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October 2026",
+      "asked": "2026-10-16",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-editorial-restrictions-or-nondisclosure",
+      "body": "ITV Cymru Wales",
+      "question": "Does ITV hold any editorial instruction, contractual restriction, confidentiality arrangement or case-specific non-disclosure agreement relevant to the 1988 Great House Farm reporting or footage, and if so what record identifies its parties, date, scope and effect?",
+      "answer": "No answer identified. ITV's 15 December response did not confirm whether any such record exists or whether a search was made. This is an enquiry about records, not an assertion that an agreement existed.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October 2026",
+      "asked": "2026-10-16",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-disclosure-request-handling",
+      "body": "ITV Cymru Wales",
+      "question": "What do ITV's records show about receipt, routing, consideration and handling of Sion Buckler's disclosure and archive enquiries, including dates, responsible teams or officers, searches and any referral to ITV central legal/business affairs?",
+      "answer": "Nia Britton explained that ITV Cymru Wales has no Wales-based legal or business-affairs staff and contacts ITV centrally for guidance. She did not identify the central team or responsible contact, and did not answer what ITV's records show about receipt, routing or handling of earlier requests. No specific handling-record search was described.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October and 15 December 2026",
+      "asked": "2026-10-16",
+      "answered": "2026-12-15",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-2012-transfer-provenance-and-nlw-accession",
+      "body": "ITV Cymru Wales",
+      "question": "Which specific Great House Farm / Llandough recordings were included in ITV's 2012 archive transfer to the National Library of Wales, and what transfer, accession, catalogue, digitisation and first-publication provenance does ITV hold for each item?",
+      "answer": "Nia Britton stated that ITV's entire archive was moved from Culverhouse Cross to NLW in 2012 and that NLW publishes selected news items on YouTube with ITV's consent. She did not identify specific recordings, accession references, transfer lists, digitisation dates, catalogue histories or first-publication dates. Partial general explanation only.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "ITV Cymru Wales correspondence, 16 October and 15 December 2026",
+      "asked": "2026-10-16",
+      "answered": "2026-12-15",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itv-wales-preservation-and-records-custodians",
+      "body": "ITV Cymru Wales",
+      "question": "Will ITV confirm preservation of all surviving Great House Farm / Llandough 1988 footage, broadcast versions, viewing copies, rushes, edit notes, transmission logs, photographs, metadata and archive records, identify custodians and search terms, and confirm referral to archive and records-management custodians?",
+      "answer": "Nia Britton described the archive system, 2012 transfer to NLW and absence of 1980s scripts, running orders, planning and correspondence. She offered a Cardiff office visit to review Cat DV and digitised material. She did not explicitly confirm a preservation hold, identify a records-management custodian, specify preservation actions or name a responsible officer. The 23 December courtesy exchange added no substantive answer.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "ITV Cymru Wales follow-up of 13 December 2026; reply 15 December; courtesy exchange 23 December 2026",
+      "asked": "2026-12-13",
+      "answered": "2026-12-15",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
           "url": ""
         }
       ]
