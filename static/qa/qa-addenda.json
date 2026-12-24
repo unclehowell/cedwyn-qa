@@ -1,7 +1,7 @@
 {
   "schema": "bucklerfamily-qa-addendum/1",
   "generated": "2026-12-24",
-  "count": 52,
+  "count": 61,
   "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Status updates are overlaid onto existing base records by stable ID. Email-only sources are labelled as private correspondence and are not yet public catalogue records; attachment-only replies remain pending review until their contents are extracted.",
   "items": [
     {
@@ -936,6 +936,168 @@
       "sources": [
         {
           "label": "Gmail correspondence: ITV Cymru Wales (private correspondence; source thread retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "charles-close-society-preservation-os-st1673",
+      "body": "Charles Close Society for the Study of Ordnance Survey Maps",
+      "question": "Will the Charles Close Society preserve any paper or electronic records in its archive, members' papers, research notes, Sheetlines source material, deposited collections or donated personal papers relating to Great House Farm / Tŷ Mawr, the naming and mapping of OS sheet ST1673, the Object Name Book, John Williams, the 1939 Western Ground Rents agreement, Mountjoy Ltd or the Bute estate (1824 to date), and confirm what it holds or who may hold it?",
+      "answer": "Request sent to the Society's Secretary / Archivist on 23 December 2026. It asks for an explicit ACCEPT or DECLINED preservation decision by 6 January 2027, naming the responsible officer, effective date, locations and scope. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "OS sheet ST1673; Object Name Book",
+      "asked": "2026-12-23",
+      "answered": "",
+      "due": "2027-01-06",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler preservation request to the Charles Close Society, 23 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "national-library-scotland-foisa-st1673-microfilm-and-preservation",
+      "body": "National Library of Scotland",
+      "question": "Will the National Library of Scotland preserve its 1977 and 1989 microfilm copies of the master survey documents for OS sheet ST1673 (editions A1 and A2), and disclose the accession/acquisition records, dates received, donor/source and correspondence with Ordnance Survey?",
+      "answer": "FOISA request and preservation notice sent to the Data Protection Officer / Head of Maps on 23 December 2026. The requested preservation confirmation is due 6 January 2027; the statutory FOISA response is requested by 26 January 2027. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "foi",
+      "reference": "FOISA 2002; OS sheet ST1673, editions A1/A2",
+      "asked": "2026-12-23",
+      "answered": "",
+      "due": "2027-01-26",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler FOISA request and preservation notice to the National Library of Scotland, 23 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mhclg-preservation-and-search-great-house-farm-records",
+      "body": "Ministry of Housing, Communities and Local Government",
+      "question": "Does MHCLG or any predecessor department hold records concerning Great House Farm / Tŷ Mawr, Llandough, John Williams, Western Ground Rents, Mountjoy Ltd or the Bute estate (1824 to date), including compulsory-purchase files, inspectors' reports, planning/local-government correspondence, file lists, retention or destruction dates; and will it preserve those records pending the enquiry?",
+      "answer": "FOI/EIR request and preservation notice sent to the Departmental Records Officer / Data Protection Officer on 23 December 2026. The request seeks an itemised file list, references and retention/destruction dates, alongside confirmation of any preservation hold. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026. The statutory response date requested is 25 January 2027; preservation confirmation requested by 6 January 2027.",
+      "status": "pending",
+      "kind": "foi",
+      "reference": "FOIA 2000 / EIR 2004",
+      "asked": "2026-12-23",
+      "answered": "",
+      "due": "2027-01-25",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler FOI/EIR request and preservation notice to MHCLG, 23 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "michaelston-le-pit-community-council-leckwith-common-records",
+      "body": "Michaelston-le-Pit and Leckwith Community Council",
+      "question": "Does Michaelston-le-Pit and Leckwith Community Council hold, or know the current custodian of, minutes, agendas, reports, correspondence, maps, plans, photographs, surveys, common-rights/grazing/access records, parish-boundary records or predecessor-record transfer/disposal schedules concerning Leckwith Common, Llandough, Great House Farm / Tŷ Mawr and adjoining historic land; and will it preserve them?",
+      "answer": "Focused preservation and records-routing enquiry sent to the Clerk on 20 December 2026. It asks for confirmation that the request reached the records custodian, identification of record series and date ranges, transfer destinations/references, and whether the Council or another body holds responsive records. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "Record-preservation and records-routing enquiry",
+      "asked": "2026-12-20",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler preservation and records-routing enquiry to Michaelston-le-Pit and Leckwith Community Council, 20 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "penarth-town-council-llandough-leckwith-historic-records",
+      "body": "Penarth Town Council",
+      "question": "Does Penarth Town Council hold, or know the current custodian of, minutes, agendas, reports, appendices, correspondence, planning consultations, maps, photographs, surveys, notices, boundary/commons/rights records or predecessor-record transfer/disposal schedules concerning Llandough, Leckwith, Great House Farm / Tŷ Mawr and adjoining historic land; and will it preserve them?",
+      "answer": "Focused preservation and records-routing enquiry sent to the Town Clerk on 20 December 2026. It asks for confirmation that a preservation instruction reached the records custodian, identification of relevant series/date ranges/services, transfer destinations and references, and whether the Council or another authority holds the records. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "Record-preservation and records-routing enquiry",
+      "asked": "2026-12-20",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler preservation and records-routing enquiry to Penarth Town Council, 20 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "cps-preservation-foi14786-ir14786-26",
+      "body": "Crown Prosecution Service",
+      "question": "Will the CPS preserve all records it holds from 1986 to date concerning Great House Farm / Tŷ Mawr, Llandough, its occupiers, Williams and Buckler families, Western Ground Rents, Mountjoy Ltd, BP Properties, any referral/advice/decision and related correspondence with South Wales Police or other agencies, and confirm the officer, effective date, systems, locations, scope and any retention rule relied upon?",
+      "answer": "Preservation request sent to the CPS Information Access Team on 20 December 2026, separate from FOI 14786 and internal review IR.14786.26. It requests category-by-category ACCEPT/REJECT answers and confirmation within 14 days, by 3 January 2027. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "FOI 14786; IR.14786.26",
+      "asked": "2026-12-20",
+      "answered": "",
+      "due": "2027-01-03",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler preservation request to CPS, 20 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "audit-wales-preservation-ir1038",
+      "body": "Audit Wales",
+      "question": "Will Audit Wales preserve any paper, electronic, SharePoint, email, backup or offsite records concerning Great House Farm / Tŷ Mawr, council dealings with the land, village green and later development, and John Williams, Western Ground Rents, Mountjoy Ltd or the Bute estate (1824 to date); and confirm the hold, officer, effective date, systems, locations and retention rules?",
+      "answer": "Preservation request sent to the Information Officer on 20 December 2026, following Audit Wales' 13 November response to IR1038, which described its retention schedule and ongoing routine disposal. The request asks for a clear category-by-category ACCEPT/REJECT answer by 3 January 2027. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "IR1038",
+      "asked": "2026-12-20",
+      "answered": "",
+      "due": "2027-01-03",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler preservation request to Audit Wales, 20 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "glamorgan-archives-pontypridd-will-1928-and-great-house-freehold",
+      "body": "Glamorgan Archives",
+      "question": "Does Glamorgan Archives hold the proved will and codicil of Alfred, Lord Pontypridd; executor and estate-administration records; Williams, Gladstone and Gaskell client/estate ledgers; any final £4 or other payment record; the 1877 Great House freehold agreement and any 1928 conveyance, assent, settlement or payment; and related transfer, accession, disposal or missing-record metadata, and will it preserve them?",
+      "answer": "Urgent preservation and catalogue-identification request sent to Glamorgan Archives on 22 December 2026 following the London Gazette notice of 30 March 1928. It asks for a preservation hold, the responsible officer and scope, whether the will/codicil, executor records, estate accounts or solicitor ledgers are held, and whether a family-held statement can help identify a catalogue or underlying record. No substantive reply is recorded in the correspondence reviewed as at 24 December 2026.",
+      "status": "pending",
+      "kind": "other",
+      "reference": "London Gazette, 30 March 1928, p.2387; 1877 Great House freehold agreement",
+      "asked": "2026-12-22",
+      "answered": "",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler urgent preservation and catalogue enquiry to Glamorgan Archives, 22 December 2026 (private email; source retained internally)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "vale-councillor-chris-franks-gld-mountjoy-files-preservation-approach",
+      "body": "Councillor Chris Franks, Vale of Glamorgan Council",
+      "question": "Will Councillor Chris Franks approach Stephen Doughty MP or the Government Legal Department to secure a formal, durable preservation hold over GLD files BV21111179/1 and BV21111179/2 (Mountjoy Limited), including indexes, registers, metadata, correspondence and retention/disposal decisions, and seek their date range, provenance, subject matter and an itemised contents list?",
+      "answer": "Sion Buckler asked Councillor Chris Franks on 22 December 2026 to make an urgent approach to Stephen Doughty MP or GLD. The request explains that GLD had said the two files were 'preserved for the time being' and asks for a formal hold that will not lapse when current correspondence ends. The councillor's office replied on 23 December that it needed to discuss the case with Stephen before making further representations; this is a holding response, not confirmation that an approach or preservation hold has been made. Follow-up remains outstanding.",
+      "status": "partly answered",
+      "kind": "other",
+      "reference": "GLD case BV21111179; BVFOI 102/26; FOIR26#29607/1",
+      "asked": "2026-12-22",
+      "answered": "2026-12-23",
+      "due": "",
+      "sources": [
+        {
+          "label": "Gmail correspondence: Sion Buckler request to Councillor Chris Franks, 22 December 2026 and office holding reply, 23 December 2026 (private email; source retained internally)",
           "url": ""
         }
       ]
