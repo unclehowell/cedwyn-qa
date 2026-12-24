@@ -1,9 +1,8 @@
 {
-  "schema": "bucklerfamily-qa-addendum/1",
+  "schema": "bucklerfamily-qa-addendum-api/1",
   "generated": "2026-12-24",
   "count": 61,
-  "note": "Human-reviewed Gmail correspondence and public request pages reconciled through 3 December 2026. Status updates are overlaid onto existing base records by stable ID. Email-only sources are labelled as private correspondence and are not yet public catalogue records; attachment-only replies remain pending review until their contents are extracted.",
-  "items": [
+  "qa": [
     {
       "id": "defra-supplementary-search-found-no-records",
       "body": "Department for Environment, Food and Rural Affairs",
